@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random-Pass(2)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 19/5/2026 -->
+     <!-- 1 hour 50min -->
+    <div class="password-generator-container">
+        <h2 class="header">Password Generator</h2>
+        <div class="password-box">
+            <div class="output-box">
+                <input type="text" class="output" >
+                <img class="check-icon" src="uncheked-icon.png" alt="">
+            </div>
+            <div class="strengh">
+                <div class="strengh-line"></div>
+            </div>
+            <div class="lenth-box">
+                <p class="lenth">15</p>
+                <input type="range" class="lenth-range" min="1" max="30" value="15">
+            </div>
+            <div class="type-box">
+                <p class="pass-type">Password Type</p>
+                <ul class="types">
+                    <li class="lower">
+                        <input type="checkbox" checked>
+                        <label>Lowercase</label>
+                    </li>
+                    <li class="upper">
+                        <input type="checkbox" >
+                        <label>Uppercase</label>
+                    </li>
+                    <li class="num">
+                        <input type="checkbox" >
+                        <label>Number</label>
+                    </li>
+                    <li class="symbol">
+                        <input type="checkbox" >
+                        <label>Symbol</label>
+                    </li>
+                    <li class="duplicate">
+                        <input type="checkbox" >
+                        <label>Exclude Duplicates</label>
+                    </li>
+                    <li class="space">
+                        <input type="checkbox" >
+                        <label>Include Space</label>
+                    </li>
+                </ul>
+            </div>
+            <div class="generate">Generate Password</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
